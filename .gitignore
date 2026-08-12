@@ -1,24 +1,28 @@
-# Byte-compiled / optimized / DLL files
+# Python cache
 __pycache__/
 *.py[cod]
 *$py.class
 
-# Environment
+# Python environments
 .env
 venv/
 env/
 ENV/
 
-# Exclude large CSV datasets (raw and processed data)
+# Node / React
+node_modules/
+dist/
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large CSV datasets
 *.csv
 ml/data/processed/
 ml/data/raw/
 
-# Exclude heavy random_forest model (exceeds GitHub 100MB limit)
+# Large ML model
 ml/models/random_forest.joblib
-
-# Jupyter Notebook Checkpoints
-.ipynb_checkpoints
-
-node_moules
-.DS_Store
