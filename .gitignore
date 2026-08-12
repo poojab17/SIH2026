@@ -19,3 +19,6 @@ ml/models/random_forest.joblib
 
 # Jupyter Notebook Checkpoints
 .ipynb_checkpoints
+
+node_moules
+.DS_Store
